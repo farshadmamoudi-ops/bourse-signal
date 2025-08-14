@@ -1,0 +1,3 @@
+streamlit
+finpy-tse
+pandas
